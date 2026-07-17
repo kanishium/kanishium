@@ -15,7 +15,7 @@
 
 <h3>A Full Stack Engineer</h3>
 
-- 🔭 I'm currently working on [shgconnect.vercel.app](https://internship-web-app-mu.vercel.app/)
+- 🔭 I'm currently working on [scholarly.vercel.app](https://internship-web-app-mu.vercel.app/)
 
 - 🌱 I'm currently learning **System Design**
 
